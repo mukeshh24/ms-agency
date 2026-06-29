@@ -1,0 +1,46 @@
+.scroll-wrapper {
+  height: 80px;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: #bff747;
+  padding: 10px 0;
+}
+
+.scroll-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  height: 100%;
+  animation: scroll-infinite 20s linear infinite;
+}
+
+.scroll-text {
+  padding-right: 50px;
+  font-size: 53px;
+  font-weight: 500;
+  color: #000000;
+  padding-left: 30px;
+}
+
+.scroll-text > span {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  line-height: 80px;
+}
+
+.scroll-text > span > img {
+  width: 30px;
+  height: 30px;
+}
+
+@keyframes scroll-infinite {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

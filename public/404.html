@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting...</title>
+    <script type="text/javascript">
+      // Save route path and restore it on reload
+      const redirect = sessionStorage.redirect;
+      if (redirect) {
+        // Clear it and replace current URL
+        sessionStorage.removeItem('redirect');
+        window.location.replace(redirect);
+      } else {
+        // Save current location
+        sessionStorage.redirect = location.pathname + location.search + location.hash;
+        window.location.replace('/digital-marketing-agency-app/');
+      }
+    </script>
+  </head>
+  <body>
+    <p>Redirecting...</p>
+  </body>
+</html>

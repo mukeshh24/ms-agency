@@ -1,0 +1,87 @@
+.hero-banner-block-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 180px 0px 100px;
+  width: 100%;
+  background: url("../../assets/common-hero-banner.jpg");
+}
+
+.hero-banner-block h1 {
+  font-size: 64px;
+  text-align: center;
+  font-weight: 300;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.hero-banner-block h1 span {
+  color: #bff747;
+}
+
+.hero-banner-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hero-banner-url-link {
+  font-size: 20px;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.hero-banner-text-link {
+  font-size: 20px;
+  color: #bff747;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.hero-banner-text-link::before {
+  content: "\2a";
+  font-family: "FontAwesome";
+  font-size: 30px;
+  color: #ffffff;
+  padding-top: 14px;
+  padding-right: 15px;
+  line-height: 0px;
+}
+
+.hero-banner-url-sub-link {
+  font-size: 20px;
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+.hero-banner-url-sub-link::before {
+  content: "\2a";
+  font-family: "FontAwesome";
+  font-size: 30px;
+  color: #ffffff;
+  padding-top: 14px;
+  padding-right: 15px;
+  line-height: 0px;
+}
+
+@media screen and (max-width: 600px) {
+  .hero-banner-block h1 {
+    font-size: 48px;
+  }
+  .hero-banner-url-link,
+  .hero-banner-text-link {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .hero-banner-block h1 {
+    font-size: 36px;
+  }
+  .hero-banner-links {
+    flex-direction: column;
+  }
+}

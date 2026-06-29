@@ -1,0 +1,99 @@
+.home-service-section {
+  padding: 60px 0px 0px;
+}
+
+.home-service-section .home-service-header-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.home-service-header-block .home-service-header-left-block {
+  width: 50%;
+}
+
+.home-service-header-left-block h3 {
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  position: relative;
+  padding-left: 25px;
+  text-transform: capitalize;
+}
+
+.home-service-header-left-block h3::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0px;
+  transform: translateY(-50%);
+  background: url("../../../assets/icon-sub-accent-heading.svg");
+  background-position: left center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 14px;
+  width: 14px;
+}
+
+.home-service-header-left-block h2 {
+  color: #ffffff;
+  font-size: 48px;
+  margin-bottom: 10px;
+  font-weight: 300;
+}
+
+.home-service-header-left-block h2 > span {
+  color: #bff747;
+  font-weight: 700;
+}
+
+.home-service-header-block .home-service-header-right-block {
+  width: 50%;
+}
+
+.home-service-header-right-block p {
+  font-size: 16px;
+  font-weight: normal;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.home-service-card {
+  padding: 0px !important;
+}
+
+.home-service-block .home-service-block-body h3 {
+  color: #ffffff;
+  text-transform: capitalize;
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.home-service-block .home-service-block-body p {
+  font-size: 14px;
+  font-weight: normal;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 1240px) {
+  .home-service-section .home-service-header-block {
+    flex-direction: column;
+  }
+  .home-service-header-block .home-service-header-left-block {
+    width: 100%;
+  }
+  .home-service-header-block .home-service-header-right-block {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .home-service-header-left-block h2 {
+    font-size: 30px;
+    margin-bottom: 0px;
+  }
+}
